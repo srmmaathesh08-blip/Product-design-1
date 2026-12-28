@@ -38,6 +38,9 @@ TO DEISGN THE GIVEN ELECTRICAL PRODUCT IN 3D ENVIRONMENT
 
 # OUTPUT :
 
+
+
+
 <img width="1600" height="855" alt="image" src="https://github.com/user-attachments/assets/02fa934c-1514-4704-9a66-256178d2774d" />
 
 
